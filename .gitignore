@@ -19,45 +19,45 @@ node_modules/
 .htaccess
 /custom_apps
 /apps*/*
-# !/apps/admin_audit
-# !/apps/appstore
-# !/apps/cloud_federation_api
-# !/apps/comments
-# !/apps/contactsinteraction
-# !/apps/dashboard
-# !/apps/dav
-# !/apps/encryption
-# !/apps/federation
-# !/apps/federatedfilesharing
-# !/apps/files
-# !/apps/files_external
-# !/apps/files_reminders
-# !/apps/files_sharing
-# !/apps/files_trashbin
-# !/apps/files_versions
-# !/apps/lookup_server_connector
-# !/apps/user_ldap
-# !/apps/oauth2
-# !/apps/profile
-# !/apps/provisioning_api
-# !/apps/settings
-# !/apps/sharebymail
-# !/apps/sharing
-# !/apps/systemtags
-# !/apps/testing
-# !/apps/updatenotification
-# !/apps/theming
-# !/apps/twofactor_backupcodes
-# !/apps/user_status
-# !/apps/weather_status
-# !/apps/webhook_listeners
-# !/apps/workflowengine
-# /apps/files_external/3rdparty/irodsphp/PHPUnitTest
-# /apps/files_external/3rdparty/irodsphp/web
-# /apps/files_external/3rdparty/irodsphp/prods/test
-# /apps/files_external/3rdparty/irodsphp/prods/tutorials
-# /apps/files_external/3rdparty/irodsphp/prods/test*
-# /apps/files_external/tests/config.*.php
+!/apps/admin_audit
+!/apps/appstore
+!/apps/cloud_federation_api
+!/apps/comments
+!/apps/contactsinteraction
+!/apps/dashboard
+!/apps/dav
+!/apps/encryption
+!/apps/federation
+!/apps/federatedfilesharing
+!/apps/files
+!/apps/files_external
+!/apps/files_reminders
+!/apps/files_sharing
+!/apps/files_trashbin
+!/apps/files_versions
+!/apps/lookup_server_connector
+!/apps/user_ldap
+!/apps/oauth2
+!/apps/profile
+!/apps/provisioning_api
+!/apps/settings
+!/apps/sharebymail
+!/apps/sharing
+!/apps/systemtags
+!/apps/testing
+!/apps/updatenotification
+!/apps/theming
+!/apps/twofactor_backupcodes
+!/apps/user_status
+!/apps/weather_status
+!/apps/webhook_listeners
+!/apps/workflowengine
+/apps/files_external/3rdparty/irodsphp/PHPUnitTest
+/apps/files_external/3rdparty/irodsphp/web
+/apps/files_external/3rdparty/irodsphp/prods/test
+/apps/files_external/3rdparty/irodsphp/prods/tutorials
+/apps/files_external/3rdparty/irodsphp/prods/test*
+/apps/files_external/tests/config.*.php
 
 # ignore themes except the example and the README
 /themes/*

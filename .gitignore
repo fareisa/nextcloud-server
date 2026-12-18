@@ -16,6 +16,7 @@ node_modules/
 /translationtool.phar
 
 # ignore all apps except core ones
+/custom_apps
 /apps*/*
 !/apps/admin_audit
 !/apps/appstore

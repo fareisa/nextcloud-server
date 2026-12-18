@@ -119,7 +119,7 @@
   },
   "devDependencies": {
     "@babel/node": "^7.20.7",
-    "@babel/preset-typescript": "^7.22.5",
+    "@babel/preset-typescript": "^8.1.8",
     "@cypress/vue2": "^2.0.1",
     "@cypress/webpack-preprocessor": "^5.17.1",
     "@jest/globals": "^29.5.0",

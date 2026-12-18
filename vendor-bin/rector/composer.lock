@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cbcd3724d64359a1c0340e0917dd53fa",
+    "content-hash": "64852c59de3c66ff02a3dfc2595cb6f5",
     "packages": [],
     "packages-dev": [
         {
@@ -119,8 +119,7 @@
                 "issues": "https://github.com/nextcloud-libraries/rector/issues",
                 "source": "https://github.com/nextcloud-libraries/rector/tree/v0.6.0"
             },
-            "time": "2026-11-29T18:43:44+00:00",
-            "published-time": "2026-11-29T18:44:29+00:00"
+            "time": "2026-11-29T18:43:44+00:00"
         },
         {
             "name": "phpstan/phpstan",
@@ -184,8 +183,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T09:27:29+00:00",
-            "published-time": "2026-12-04T09:28:08+00:00"
+            "time": "2026-12-04T09:27:29+00:00"
         },
         {
             "name": "psr/clock",
@@ -495,16 +493,16 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.9.3",
+            "version": "2.9.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "46b7a6fc58f6ee2a297fd30ef539f8c0c45aaa22"
+                "reference": "5e5402839363b6deee8d0ced59f6d6f84ac524f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/46b7a6fc58f6ee2a297fd30ef539f8c0c45aaa22",
-                "reference": "46b7a6fc58f6ee2a297fd30ef539f8c0c45aaa22",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/5e5402839363b6deee8d0ced59f6d6f84ac524f5",
+                "reference": "5e5402839363b6deee8d0ced59f6d6f84ac524f5",
                 "shasum": ""
             },
             "require": {
@@ -512,6 +510,7 @@
                 "phpstan/phpstan": "^2.4"
             },
             "conflict": {
+                "driftingly/rector-laravel": "*",
                 "rector/rector-doctrine": "*",
                 "rector/rector-downgrade-php": "*",
                 "rector/rector-pest": "*",
@@ -541,7 +540,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.9.3"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.6"
             },
             "funding": [
                 {
@@ -549,8 +548,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T16:49:31+00:00",
-            "published-time": "2026-12-04T16:49:39+00:00"
+            "time": "2026-12-15T12:04:34+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -623,5 +621,5 @@
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }

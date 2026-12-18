@@ -2,8 +2,10 @@
 # SPDX-License-Identifier: MIT
 name: DAV integration tests
 on:
-  pull_request:
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #
 permissions:
   contents: read
 

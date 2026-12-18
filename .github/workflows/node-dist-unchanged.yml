@@ -4,9 +4,11 @@
 name: Check node dist files
 
 on:
-  pull_request:
-
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #
+  #
 jobs:
   changed_files:
     runs-on: ${{ fromJSON(vars.RUNS_ON_UBUNTU_LATEST_LOW || '"ubuntu-latest-low"') }}

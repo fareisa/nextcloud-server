@@ -9,12 +9,14 @@
 name: Auto approve Dependabot PRs
 
 on:
-  pull_request:
-    branches:
-      - main
-      - master
-      - stable*
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #     branches:
+  #       - main
+  #       - master
+  #       - stable*
+  #
 permissions:
   contents: read
 

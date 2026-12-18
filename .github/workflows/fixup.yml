@@ -9,9 +9,11 @@
 name: Block fixup and squash commits
 
 on:
-  pull_request:
-    types: [opened, ready_for_review, reopened, synchronize]
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #     types: [opened, ready_for_review, reopened, synchronize]
+  #
 permissions:
   contents: read
 

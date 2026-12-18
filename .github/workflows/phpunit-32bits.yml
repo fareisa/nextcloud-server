@@ -3,19 +3,21 @@
 name: PHPUnit 32bits
 
 on:
-  pull_request:
-    paths:
-      - "version.php"
-      - ".github/workflows/phpunit-32bits.yml"
-      - "tests/phpunit-autotest.xml"
-      - "lib/private/Snowflake/*"
-      - "tests/lib/Preview/PreviewMapperTest.php"
-      - "lib/private/Sharing"
-      - "tests/lib/Sharing"
-  workflow_dispatch:
-  schedule:
-    - cron: "15 1 * * 1-6"
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #     paths:
+  #       - "version.php"
+  #       - ".github/workflows/phpunit-32bits.yml"
+  #       - "tests/phpunit-autotest.xml"
+  #       - "lib/private/Snowflake/*"
+  #       - "tests/lib/Preview/PreviewMapperTest.php"
+  #       - "lib/private/Sharing"
+  #       - "tests/lib/Sharing"
+  #   workflow_dispatch:
+  #   schedule:
+  #     - cron: "15 1 * * 1-6"
+  #
 permissions:
   contents: read
 

@@ -3,9 +3,11 @@
 name: Update 3rdparty command
 
 on:
-  issue_comment: # zizmor: ignore[dangerous-triggers]
-    types: created
-
+  workflow_call:
+  # Disabled original triggers:
+  #   issue_comment: # zizmor: ignore[dangerous-triggers]
+  #     types: created
+  #
 permissions:
   contents: read
 

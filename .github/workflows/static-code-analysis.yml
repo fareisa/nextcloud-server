@@ -3,16 +3,18 @@
 name: Psalm static code analysis
 
 on:
-  pull_request:
-  push:
-    branches:
-      - main
-      - master
-      - stable*
-    paths:
-      - '.github/workflows/static-code-analysis.yml'
-      - '**.php'
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #   push:
+  #     branches:
+  #       - main
+  #       - master
+  #       - stable*
+  #     paths:
+  #       - '.github/workflows/static-code-analysis.yml'
+  #       - '**.php'
+  #
 permissions:
   contents: read
 

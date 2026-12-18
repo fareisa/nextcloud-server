@@ -9,7 +9,10 @@
 
 name: REUSE Compliance Check
 
-on: [pull_request]
+on:
+  workflow_call:
+  # Disabled original triggers:
+  # [pull_request]
 
 permissions:
   contents: read

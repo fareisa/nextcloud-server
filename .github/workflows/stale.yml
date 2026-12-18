@@ -3,10 +3,12 @@
 name: Close stale issues
 
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * *"
-
+  workflow_call:
+  # Disabled original triggers:
+  #   workflow_dispatch:
+  #   schedule:
+  #     - cron: "0 0 * * *"
+  #
 permissions:
   contents: read
 

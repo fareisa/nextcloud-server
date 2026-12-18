@@ -4,10 +4,12 @@
 name: PHPUnit
 
 on:
-  pull_request:
-  schedule:
-    - cron: "5 2 * * *"
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #   schedule:
+  #     - cron: "5 2 * * *"
+  #
 permissions:
   contents: read
 

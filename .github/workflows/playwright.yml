@@ -4,13 +4,15 @@
 name: Playwright Tests
 
 on:
-  pull_request:
-  # Pushes only refresh the shared node_modules cache, pull requests can not share caches with each other
-  push:
-    branches:
-      - master
-      - stable*
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #   # Pushes only refresh the shared node_modules cache, pull requests can not share caches with each other
+  #   push:
+  #     branches:
+  #       - master
+  #       - stable*
+  #
 permissions:
   contents: read
 

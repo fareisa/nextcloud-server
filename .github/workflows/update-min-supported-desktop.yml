@@ -4,10 +4,12 @@
 name: Update min supported desktop version
 
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * 1"
-
+  workflow_call:
+  # Disabled original triggers:
+  #   workflow_dispatch:
+  #   schedule:
+  #     - cron: "0 0 * * 1"
+  #
 permissions:
   contents: read
 

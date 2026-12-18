@@ -4,13 +4,15 @@
 name: Update Node dist
 
 on:
-  workflow_dispatch:
-  push:
-    branches:
-      # implemented since 35, once branched off, add your stable branch here
-      - master
-      - stable35
-
+  workflow_call:
+  # Disabled original triggers:
+  #   workflow_dispatch:
+  #   push:
+  #     branches:
+  #       # implemented since 35, once branched off, add your stable branch here
+  #       - master
+  #       - stable35
+  #
 permissions:
   contents: write
 

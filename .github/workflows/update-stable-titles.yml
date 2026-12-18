@@ -3,11 +3,13 @@
 name: Update PRs titles on stable branches
 
 on:
-  pull_request:
-    types: [opened, edited]
-    branches:
-      - "stable*"
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #     types: [opened, edited]
+  #     branches:
+  #       - "stable*"
+  #
 concurrency:
   group: stable-pr-title-${{ github.event.pull_request.number }}
   cancel-in-progress: true

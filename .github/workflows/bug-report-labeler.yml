@@ -3,9 +3,11 @@
 
 name: Auto-label bug reports
 on:
-  issues:
-    types: [opened]
-
+  workflow_call:
+  # Disabled original triggers:
+  #   issues:
+  #     types: [opened]
+  #
 jobs:
   add-version-label:
     if: contains(github.event.issue.title, '[Bug]')

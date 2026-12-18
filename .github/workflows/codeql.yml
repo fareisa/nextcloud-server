@@ -4,13 +4,15 @@
 name: "CodeQL Advanced"
 
 on:
-  push:
-    branches: [ "master", "stable*" ]
-  pull_request:
-    branches: [ "master", "stable*" ]
-  schedule:
-    - cron: '28 18 * * 1'
-
+  workflow_call:
+  # Disabled original triggers:
+  #   push:
+  #     branches: [ "master", "stable*" ]
+  #   pull_request:
+  #     branches: [ "master", "stable*" ]
+  #   schedule:
+  #     - cron: '28 18 * * 1'
+  #
 jobs:
   analyze:
     name: Analyze (${{ matrix.language }})

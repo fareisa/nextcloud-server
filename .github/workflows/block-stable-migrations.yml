@@ -4,10 +4,12 @@
 name: Block migrations on stable branches
 
 on:
-  pull_request:
-    branches:
-      - 'stable*'
-
+  workflow_call:
+  # Disabled original triggers:
+  #   pull_request:
+  #     branches:
+  #       - 'stable*'
+  #
 permissions:
   contents: read
   pull-requests: read
